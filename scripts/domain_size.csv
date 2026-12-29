@@ -1,0 +1,29 @@
+test,quantity,value
+"D, radial reference, outer radius 4 instead of 5",change of lam,5.3229365359896974e-11
+"D, radial reference, outer radius 4 instead of 5","change of density, L1",3.4862040311567277e-08
+"D, radial reference, outer radius 6 instead of 5",change of lam,2.774447338538266e-13
+"D, radial reference, outer radius 6 instead of 5","change of density, L1",1.663647908757095e-12
+"D, SPS with h=0.2, square (-6,6)^2 instead of (-4,4)^2",change of lam,1.1030117375021575e-09
+"D, SPS with h=0.2, square (-6,6)^2 instead of (-4,4)^2","change of density, L1",1.3632330393420492e-08
+"D, SPS with h=0.2, square (-6,6)^2 instead of (-4,4)^2",change of t*,0.0
+"D, SPS with h=0.2, square (-6,6)^2 instead of (-4,4)^2","largest density at the wall of (-4,4)^2",2.1975563561266226e-08
+"D, SPS with h=0.1, square (-6,6)^2 instead of (-4,4)^2",change of lam,1.5684259446757665e-10
+"D, SPS with h=0.1, square (-6,6)^2 instead of (-4,4)^2","change of density, L1",1.0910552958875999e-08
+"D, SPS with h=0.1, square (-6,6)^2 instead of (-4,4)^2",change of t*,0.0
+"D, SPS with h=0.1, square (-6,6)^2 instead of (-4,4)^2","largest density at the wall of (-4,4)^2",1.1735129150500975e-08
+"T1, line reference on (-10,10) instead of (-7,7)",change of lam,1.3100631690576847e-14
+"T1, line reference on (-10,10) instead of (-7,7)","change of density, L1",2.108175754649137e-12
+"T2, line reference on (-10,10) instead of (-7,7)",change of lam,1.5566214983664395e-11
+"T2, line reference on (-10,10) instead of (-7,7)","change of density, L1",2.3418738382290674e-11
+"run 1, (-10,10) instead of (-7,7)",change of t*,0.0
+"run 1, (-10,10) instead of (-7,7)",relative change of C_on,2.3314683517128287e-15
+"run 2, (-10,10) instead of (-7,7)",change of t*,0.0
+"run 2, (-10,10) instead of (-7,7)",relative change of C_on,1.0880185641326534e-14
+"run 3, (-10,10) instead of (-7,7)",change of t*,0.0
+"run 3, (-10,10) instead of (-7,7)",relative change of C_on,1.920359427032281e-10
+"run 4, (-10,10) instead of (-7,7)",change of t*,0.0
+"run 4, (-10,10) instead of (-7,7)",relative change of C_on,1.2212453270876722e-15
+"run 5, (-10,10) instead of (-7,7)",change of t*,0.0
+"run 5, (-10,10) instead of (-7,7)",relative change of C_on,8.298611797741273e-10
+"run 6, radius 4.5 instead of 3",change of t*,0.0
+"run 6, radius 4.5 instead of 3",relative change of C_on,6.973355226591593e-11
